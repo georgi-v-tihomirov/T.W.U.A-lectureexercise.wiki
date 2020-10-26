@@ -7,3 +7,5 @@ here is the documentation
 | col1 text | col2 text | col3 text |
 
 ![This is a planet.](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/blob/main/Cybertron-Map.jpg)
+
+[george.tihomirov@abv.bg](mailto:george.tihomirov@abv.bg)
