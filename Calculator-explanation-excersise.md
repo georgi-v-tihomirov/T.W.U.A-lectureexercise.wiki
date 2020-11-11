@@ -9,7 +9,7 @@ After you have opened the app, enter the first number, press one of the buttons 
 This guide will help you to understand the basic functions of the calculator app.
 
 ## Described operations
-* addition 
+* addition [addition](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Calculator-explanation-excersise/_edit#addition)
 * subtraction
 * multiplication
 * division
