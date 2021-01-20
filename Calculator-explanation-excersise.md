@@ -1,3 +1,5 @@
+In this page you will find information about the basic Microsoft Calculator app features. 
+
 # How to use the calculator app
 
 The calculator app is the easiest way to perform different calculations.
