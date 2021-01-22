@@ -24,3 +24,5 @@ _With PowerPoint you can:_
 [Insert a picture from your device in a PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Insert-a-picture-from-your-device-in-a-PowerPoint-presentation)
 
 [Insert a picture from Internet in a PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Insert-a-picture-from-Internet-in-a-PowerPoint-presentation)
+
+[View a PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/View-a-PowerPoint-presentation)
