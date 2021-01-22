@@ -2,13 +2,13 @@
 
 ### Summary
 
-_In this section, you will learn how to save a PowerPoint presentation._
+In this section, you will learn how to save a PowerPoint presentation.
 
 ### Prerequisites
 
-* _Windows 7 or newer_
-* _Microsoft PowerPoint 2007 or newer_
-* _A PowerPoint presentation_
+* Windows 7 or newer
+* Microsoft PowerPoint 2007 or newer
+* A PowerPoint presentation
 
 ### Steps
 
