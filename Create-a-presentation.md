@@ -12,8 +12,8 @@ _In this section, you will learn how to create a blank PowerPoint presentation._
 ### Steps
 
 1. Open PowerPoint from the Desktop icon or the icon in the Start menu.
-2. Select **Create**
-3. Select **Blank Presentation**
+2. Select **Create**.
+3. Select **Blank Presentation**.
 
 ![Creating new PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/blob/main/create_presentation.jpg)
 
