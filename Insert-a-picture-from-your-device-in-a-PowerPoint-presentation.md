@@ -2,14 +2,14 @@
 
 ### Summary
 
-_In this section, you will learn how to insert a picture from your device in a PowerPoint presentation._
+In this section, you will learn how to insert a picture from your device in a PowerPoint presentation.
 
 ### Prerequisites
 
-* _Windows 7 or newer_
-* _Microsoft PowerPoint 2007 or newer_
-* _A PowerPoint presentation_
-* _A picture to be inserted to the presentation_
+* Windows 7 or newer
+* Microsoft PowerPoint 2007 or newer
+* A PowerPoint presentation
+* A picture to be inserted to the presentation
 
 ### Steps
 
