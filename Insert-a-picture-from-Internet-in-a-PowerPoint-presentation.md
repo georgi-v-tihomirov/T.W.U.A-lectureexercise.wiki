@@ -2,7 +2,7 @@
 
 ### Summary
 
-_In this section, you will learn how to insert a picture from your device in a PowerPoint presentation._
+_In this section, you will learn how to insert a picture from Internet in a PowerPoint presentation._
 
 ### Prerequisites
 
