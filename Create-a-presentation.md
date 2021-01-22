@@ -1,5 +1,3 @@
-## Task
-
 ### Summary
 
 In this section, you will learn how to create a blank PowerPoint presentation.
