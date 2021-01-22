@@ -2,16 +2,16 @@
 
 ### Summary
 
-_Microsoft PowerPoint is a program for creating presentations._
+Microsoft PowerPoint is a program for creating presentations.
 
 ### Detailed Overview
 
-_With PowerPoint you can:_
-* _Create new presentations from template or scratch_
-* _Edit PowerPoint compatible presentations_
-* _Create interactive presentations – include images, videos, transitions, effects_
-* _Share your presentations with others_
-* _View presentations on PC, MAC, phone (iOS/Android) or tablet (iOS/Android) via the PowerPoint App_
+With PowerPoint you can:
+* Create new presentations from template or scratch
+* Edit PowerPoint compatible presentations
+* Create interactive presentations – include images, videos, transitions, effects
+* Share your presentations with others
+* View presentations on PC, MAC, phone (iOS/Android) or tablet (iOS/Android) via the PowerPoint App
 
 ### Task topic:
 
