@@ -1,14 +1,12 @@
-## Task
-
 ### Summary
 
-_In this section, you will learn how to insert a new slide in PowerPoint presentation._
+In this section, you will learn how to insert a new slide in PowerPoint presentation.
 
 ### Prerequisites
 
-* _Windows 7 or newer_
-* _Microsoft PowerPoint 2007 or newer_
-* _A PowerPoint presentation_
+* Windows 7 or newer
+* Microsoft PowerPoint 2007 or newer
+* A PowerPoint presentation
 
 ### Steps
 
