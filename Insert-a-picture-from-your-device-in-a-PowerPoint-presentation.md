@@ -1,3 +1,5 @@
+## Task
+
 ### Summary
 
 _In this section, you will learn how to insert a picture from your device in a PowerPoint presentation._
