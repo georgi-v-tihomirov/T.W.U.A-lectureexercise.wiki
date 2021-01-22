@@ -18,10 +18,10 @@ _In this section, you will learn how to create a blank PowerPoint presentation._
 
 ### Result
 
-_You will create a new blank PowerPoint presentation._
+You will create a new blank PowerPoint presentation.
 
 ### Example
 
-_If you have completed the steps, you will see this on the screen:_
+If you have completed the steps, you will see this on the screen:
 
 ![New blank PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/blob/main/new_blank_presentation.png)
