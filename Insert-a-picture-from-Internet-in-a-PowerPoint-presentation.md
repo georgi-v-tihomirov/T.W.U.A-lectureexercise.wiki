@@ -1,5 +1,3 @@
-## Task
-
 ### Summary
 
 In this section, you will learn how to insert a picture from Internet in a PowerPoint presentation.
