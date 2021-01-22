@@ -13,6 +13,11 @@ _With PowerPoint you can:_
 * _Share your presentations with others_
 * _View presentations on PC, MAC, phone (iOS/Android) or tablet (iOS/Android) via the PowerPoint App_
 
-###Task topic:
+### Task topic:
 
 [Create new blank PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Create-a-presentation)
+
+[Save a PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Save-a-presentation)
+
+[Insert a new slide in PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Insert-a-new-slide-in-a-PowerPoint-presentation)
+
