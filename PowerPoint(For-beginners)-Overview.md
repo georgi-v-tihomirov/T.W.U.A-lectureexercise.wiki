@@ -19,5 +19,6 @@ _With PowerPoint you can:_
 
 [Save a PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Save-a-presentation)
 
-[Insert a new slide in PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Insert-a-new-slide-in-a-PowerPoint-presentation)
+[Insert a new slide in a PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Insert-a-new-slide-in-a-PowerPoint-presentation)
 
+[Insert a picture from your device in a PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Insert-a-picture-from-your-device-in-a-PowerPoint-presentation)
