@@ -14,4 +14,5 @@ _With PowerPoint you can:_
 * _View presentations on PC, MAC, phone (iOS/Android) or tablet (iOS/Android) via the PowerPoint App_
 
 ###Task topic:
+
 [Create new blank PowerPoint presentation](https://github.com/georgi-v-tihomirov/T.W.U.A-lectureexercise/wiki/Create-a-presentation)
