@@ -2,12 +2,12 @@
 
 ### Summary
 
-_In this section, you will learn how to create a blank PowerPoint presentation._
+In this section, you will learn how to create a blank PowerPoint presentation.
 
 ### Prerequisites
 
-* _Windows 7 or newer_
-* _Microsoft PowerPoint 2007 or newer_
+* Windows 7 or newer
+* Microsoft PowerPoint 2007 or newer
 
 ### Steps
 
